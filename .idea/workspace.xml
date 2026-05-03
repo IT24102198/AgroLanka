@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e26bd53f-336f-4f79-9a20-25f0efbfc370" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/MobileApp/App.js" beforeDir="false" afterPath="$PROJECT_DIR$/MobileApp/App.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MobileApp/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/MobileApp/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MobileApp/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/MobileApp/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MobileApp/src/context/AuthContext.js" beforeDir="false" afterPath="$PROJECT_DIR$/MobileApp/src/context/AuthContext.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MobileApp/src/navigation/AppNavigator.js" beforeDir="false" afterPath="$PROJECT_DIR$/MobileApp/src/navigation/AppNavigator.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MobileApp/src/screens/LandingScreen.js" beforeDir="false" afterPath="$PROJECT_DIR$/MobileApp/src/screens/LandingScreen.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MobileApp/src/utils/translations.js" beforeDir="false" afterPath="$PROJECT_DIR$/MobileApp/src/utils/translations.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3BPgGKftAupOl98mrp2D8bktWPh" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "develop2.0",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Uni/Y2S2/WMT/WMT_G11_Mobileapp/WMT_11_MobileApp",
+    "settings.editor.selected.configurable": "Errors"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e26bd53f-336f-4f79-9a20-25f0efbfc370" name="Changes" comment="" />
+      <created>1774396041669</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774396041669</updated>
+    </task>
+    <servers />
+  </component>
+</project>
